@@ -74,8 +74,8 @@ Solved GFG: <problem title> today
 <!--PROGRESS_START-->
 | Platform | Progress | Done |
 |---|---|---|
-| LeetCode | `██████████░░░░░░░░░░` | 48 / 96 (50%) |
-| GeeksforGeeks | `███░░░░░░░░░░░░░░░░░` | 48 / 299 (16%) |
+| LeetCode | `██████████░░░░░░░░░░` | 49 / 96 (51%) |
+| GeeksforGeeks | `███░░░░░░░░░░░░░░░░░` | 49 / 299 (16%) |
 <!--PROGRESS_END-->
 
 ---
